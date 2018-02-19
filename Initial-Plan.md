@@ -1,6 +1,6 @@
 ## Idea
 
-A website that collects lunch menus around university campus and provides functionaliteasy search and rating
+A website that collects lunch menus around university campus and provides easy searching and rating of menus.
 
 ## Technologies
 

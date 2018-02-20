@@ -7,5 +7,6 @@
 
 # Kasutajaliidese eskiisid
 ![Esileht](https://raw.githubusercontent.com/karniol/lunchbottu/master/docs/img/esileht.png)
+![Menüü](https://raw.githubusercontent.com/karniol/lunchbottu/master/docs/img/men%C3%BC%C3%BC.png)
 
 

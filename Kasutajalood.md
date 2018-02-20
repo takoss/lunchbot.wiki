@@ -1,4 +1,4 @@
-# User stoys
+# Kasutajalood
 * Kasutajana tahan saada üle vaadet TTÜ campuse peal olevatest söögikohtadest ning nende menüüsid eraldi uurida.
 * Kasutajana tahan valida TTÜ peal olevat söögikohta valides vastava koha menüüst.
 * Kasutajana tahan sirvida menüüde vahel.

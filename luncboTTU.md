@@ -6,5 +6,6 @@
 * Kasutajana sooviksin ma hinnata erinevaid toite nii kommenteerides kui ka pilti lisades.
 
 # Kasutajaliidese eskiisid
+![Esileht](https://raw.githubusercontent.com/karniol/lunchbottu/master/docs/img/esileht.png)
 
 

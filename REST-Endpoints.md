@@ -30,10 +30,10 @@ Returns: <br>
 
 ### Getting menu details
 
-Endpoint: `/menus/{cafe-id}` <br> 
-**UNIMPLEMENTED** <br>
+Endpoint: `/menus/{cafe-id}/menu` <br> 
 Method: GET <br>
 Returns: (returns only EUR currency at the moment)<br>
+(for query: /menus/1/menu)
 ```
 {
     "id": 56,

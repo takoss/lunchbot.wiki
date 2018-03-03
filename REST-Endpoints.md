@@ -33,19 +33,25 @@ Returns: <br>
 Endpoint: `/menus/{cafe-id}` <br> 
 **UNIMPLEMENTED** <br>
 Method: GET <br>
-Returns: <br>
+Returns: (returns only EUR currency at the moment)<br>
 ```
 {
-    "name": "cafeName",
-    "date": "date",
-    "items": [
+    "id": 50,
+    "name": "Ehitajate tee 5, Tallinn (TTÜ, peahoone)",
+    "menuItems": [
         {
-            "name": "itemOneName",
-            "price": "€0.00"
+            "id": 442,
+            "name": "Suvikõrvitsapüreesupp basiilikuga",
+            "currency": "EUR",
+            "price_big_decimal": 1.2,
+            "price_string": "€1.20"
         },
         {
-            "name": "itemTwoName",
-            "price": "€1.53"
+            "id": 443,
+            "name": "Hartšoo veiselihaga",
+            "currency": "EUR",
+            "price_big_decimal": 2,
+            "price_string": "€2.00"
         }
     ]
 }

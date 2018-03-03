@@ -24,16 +24,12 @@ Returns: <br>
     }
 ]
 ```
-<br>
-
-
-
 ### Getting menu details
 
 Endpoint: `/menus/{cafe-id}/menu` <br> 
 Method: GET <br>
 Returns: (returns only EUR currency at the moment)<br>
-(for query: /menus/1/menu)
+(example for query: /menus/1/menu, the topmost ID is the ID of the menu)
 ```
 {
     "id": 56,

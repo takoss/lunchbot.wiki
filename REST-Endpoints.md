@@ -10,7 +10,6 @@ You can also give parameters.
 ### Getting cafe details
 
 Endpoint: `/cafes` <br> 
-**UNIMPLEMENTED** <br>
 Method: GET <br>
 Returns: <br>
 ```

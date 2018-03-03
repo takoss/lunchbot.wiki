@@ -36,19 +36,20 @@ Method: GET <br>
 Returns: (returns only EUR currency at the moment)<br>
 ```
 {
-    "id": 50,
+    "id": 56,
     "name": "Ehitajate tee 5, Tallinn (TTÜ, peahoone)",
+    "date": "26.02.2018",
     "menuItems": [
         {
-            "id": 442,
-            "name": "Suvikõrvitsapüreesupp basiilikuga",
+            "id": 496,
+            "name": "Seenepüreesupp",
             "currency": "EUR",
             "price_big_decimal": 1.2,
             "price_string": "€1.20"
         },
         {
-            "id": 443,
-            "name": "Hartšoo veiselihaga",
+            "id": 497,
+            "name": "Aedvilja -  kalasupp kinoaga",
             "currency": "EUR",
             "price_big_decimal": 2,
             "price_string": "€2.00"
@@ -56,6 +57,3 @@ Returns: (returns only EUR currency at the moment)<br>
     ]
 }
 ```
-
-
-

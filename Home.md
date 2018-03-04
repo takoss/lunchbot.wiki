@@ -5,15 +5,18 @@
 * [Initial Plan](https://github.com/karniol/lunchbot/wiki/Initial-Plan)
 * [State of the Project](https://github.com/karniol/lunchbot/wiki/State-of-the-Project)
 
-## Documentation
-
-* [MariaDB Setup](https://github.com/karniol/lunchbot/wiki/MariaDB-Setup)
-* [Lombok Setup](https://github.com/karniol/lunchbot/wiki/Lombok-Setup)
+## Design
 * [User Stories](https://github.com/karniol/lunchbot/wiki/User-Stories)
 * [User Interface](https://github.com/karniol/lunchbot/wiki/User-Interface)
 
+## Documentation
+### Setup
+* [MariaDB Setup](https://github.com/karniol/lunchbot/wiki/MariaDB-Setup)
+* [Lombok Setup](https://github.com/karniol/lunchbot/wiki/Lombok-Setup)
+
+### API
+* [REST Endpoints](https://github.com/karniol/lunchbot/wiki/REST-Endpoints)
+
 ## Philosophy
-
 * [5 Lean Principles to Follow](https://github.com/karniol/lunchbot/wiki/5-Lean-Principles-to-Follow)
-
 

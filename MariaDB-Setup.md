@@ -1,5 +1,5 @@
-## MariaDB
 * Download and install MariaDB.
+  * Homebrew: `brew install mariadb`
 * Set and remember your password. You may also leave it blank.
 
 ### Login using HeidiSQL

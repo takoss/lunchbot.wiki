@@ -7,12 +7,13 @@
 
 ## Documentation
 
-* 
+* [MariaDB Setup](https://github.com/karniol/lunchbot/wiki/MariaDB-Setup)
+* [Lombok Setup](https://github.com/karniol/lunchbot/wiki/Lombok-Setup)
+* [User Stories](https://github.com/karniol/lunchbot/wiki/User-Stories)
+* [User Interface](https://github.com/karniol/lunchbot/wiki/User-Interface)
 
 ## Philosophy
 
 * [5 Lean Principles to Follow](https://github.com/karniol/lunchbot/wiki/5-Lean-Principles-to-Follow)
-
-
 
 

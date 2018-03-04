@@ -1,0 +1,34 @@
+# February 26, 2018
+
+The analysis that has to be done before creating the application is pretty much finished and the parser for some of the restaurants' menus is finished. We have fallen a bit behind schedule on starting development on the application, but we will try to get a working MVP ready by the first deadline.
+
+## Activities up until now
+#### Liis
+* User stories
+* User interface prototyping
+
+#### Charlie
+* Repository and wiki setup
+* Menu parser development
+
+#### Tanel
+* Software stacks setup
+* Database setup
+
+## Tasks as user stories
+
+Tasks to complete during the first iteration with assignee, scope and deadline.
+
+**Definition:**  one complexity unit - one hour of work of an experienced programmer who is familiar with the necessary tools.
+
+* As a user, I want to have an easy-to-read overview of the menus of restaurants around university campus, because then it is easier to decide where I want to eat.
+  * Create script that parses menu data from restaurant menus.  `Charlie` `5`  `completed`
+    * _Only restaurants of Daily's restaurants in the first iteration_
+  * Create a database with places and their menus.  `Tanel`  `3`  `01.03`
+  * Create script which inserts menu data to the database.  `Charlie`  `2` `05.03`
+  * Create back-end functionality for sending the menu of a specific restaurant to front-end. `Tanel`  `3` `05.03`
+  * Create front-end which displays appropriate menu data to the user.  `Liis`  `5`  `05.03`
+
+* As a user, I want to browse through different menus easily.
+  * Create back-end functionality for sending information about all restaurants to front-end. `Tanel` `2` `03.03`
+  * Create a logical navigation system in front-end for switching restaurants.  `Liis`  `3` `03.03`

@@ -1,17 +1,17 @@
 ## Using REST
-You can use REST by just navigating to a certain URL, called an endpoint.
 
-So, if you have an endpoint that is /menus/ that gives you back all the menus and your server is located at localhost:8080 (which ours is at the moment), then if you go to the address (with your browser) `localhost:8080/menus/`, you get a response in JSON.
+We use REST by navigating to a URL called an endpoint.
 
-You can also give parameters.
+Given an endpoint `/menus/` that returns all the saved menus and a Spring server located at `localhost:8080`, we can send a GET request to `localhost:8080/menus/`, which will yield a response in JSON. It is also possible to give parameters.
 
+## Endpoints
 
-## UI endpoints
-### Getting cafe details
+### Cafe details
 
-Endpoint: `/cafes` <br> 
-Method: GET <br>
-Returns: <br>
+* Endpoint: `/cafes`
+* Method: GET
+* Returns:
+
 ```
 [
     {
@@ -24,12 +24,17 @@ Returns: <br>
     }
 ]
 ```
-### Getting menu details
 
-Endpoint: `/menus/{cafe-id}/menu` <br> 
-Method: GET <br>
-Returns: (returns only EUR currency at the moment)<br>
-(example for query: /menus/1/menu, the topmost ID is the ID of the menu)
+### Menu details
+
+* Endpoint: `/menus/{cafe-id}/menu`
+* Method: GET
+* Returns: (returns only EUR currency at the moment)
+
+Example query: `/menus/1/menu`
+
+The topmost `id` is the identification number of the menu.
+
 ```
 {
     "id": 56,

@@ -1,1 +1,1 @@
-[Back to Table of Contents](https://github.com/karniol/lunchbot/wiki)
+[Table of Contents](https://github.com/karniol/lunchbot/wiki)

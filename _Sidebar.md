@@ -1,1 +1,1 @@
-Welcome to Lunchbot wiki! [Table of Contents](https://github.com/karniol/lunchbot/wiki)
+[Welcome to Lunchbot wiki!](https://github.com/karniol/lunchbot/wiki)

@@ -1,3 +1,24 @@
+# March 07, 2018
+
+## Second iteration plans
+ 
+* Rename cafe -> food service and cafes -> food services everywhere
+* Code refactoring
+* Make parsers for the rest of the cafes
+* Make different URL-s parse with different parsers
+* Front-end pull list of /cafes from server and display their menus.
+* Back button to menu view
+* Filter menuitems by price
+* Make menu colors static
+* Redesign & document database tables
+* Document REST endpoints
+* Ask the cafe companies whether they could keep the filename same.
+
+## Third iteration plans
+* Web form for adding - think whether it has a point
+* Make clickable link from menu to google maps location
+* Rating system
+
 # February 26, 2018
 
 The analysis that has to be done before creating the application is pretty much finished and the parser for some of the restaurants' menus is finished. We have fallen a bit behind schedule on starting development on the application, but we will try to get a working MVP ready by the first deadline.

@@ -14,9 +14,12 @@
 * [MariaDB Setup](https://github.com/karniol/lunchbot/wiki/MariaDB-Setup)
 * [Lombok Setup](https://github.com/karniol/lunchbot/wiki/Lombok-Setup)
 
+### Definitions
+* [General Definitions](https://github.com/karniol/lunchbot/wiki/General-Definitions)
+* [Database Definitions](https://github.com/karniol/lunchbot/wiki/Database-Definitions)
+
 ### API
 * [REST Endpoints](https://github.com/karniol/lunchbot/wiki/REST-Endpoints)
 
 ## Philosophy
 * [5 Lean Principles to Follow](https://github.com/karniol/lunchbot/wiki/5-Lean-Principles-to-Follow)
-

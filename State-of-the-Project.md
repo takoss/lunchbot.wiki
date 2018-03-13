@@ -24,7 +24,7 @@
 - Keep going
 
 
-# March 07, 2018
+# March 7, 2018
 
 ## Second iteration plans
  

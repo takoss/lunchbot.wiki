@@ -9,7 +9,7 @@
 - Kanban board in Trello
 - Divide tasks between the team members
 - Use uniform terminology to avoid confusion
-- Familiarize all team members with both front- and back-end technologies to make development independent of the progress of another team member
+- Familiarize all team members with both front- and back-end technologies
 
 #### More
 - Teach each other about what we have learned about the used technologies
@@ -18,7 +18,7 @@
 - Write code comments
 
 #### Less
-- 
+- Make development less dependent of the progress of another team member
 
 #### Keep
 - Keep going

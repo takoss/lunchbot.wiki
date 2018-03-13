@@ -3,7 +3,7 @@
 ## General
 
 * [Initial Plan](https://github.com/karniol/lunchbot/wiki/Initial-Plan)
-* [State of the Project](https://github.com/karniol/lunchbot/wiki/State-of-the-Project)
+* [**State of the Project**](https://github.com/karniol/lunchbot/wiki/State-of-the-Project)
 
 ## Design
 * [User Stories](https://github.com/karniol/lunchbot/wiki/User-Stories)

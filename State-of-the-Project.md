@@ -3,22 +3,25 @@
 ## Retrospective
 
 #### Stop
-
-
+- Procrastination :-)
 
 #### Start
-
-
+- Kanban board in Trello
+- Divide tasks between the team members
+- Use uniform terminology to avoid confusion
+- Familiarize all team members with both front- and back-end technologies to make development independent of the progress of another team member
 
 #### More
-
-
+- Teach each other about what we have learned about the used technologies
+- Granular tasks and setting deadlines for these tasks
+- Write documentation
+- Write code comments
 
 #### Less
-
+- 
 
 #### Keep
-
+- Keep going
 
 
 # March 07, 2018

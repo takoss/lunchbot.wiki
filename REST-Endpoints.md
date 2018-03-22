@@ -53,7 +53,7 @@ Example query: `/foodservices/1/menus/today`
         "lon": null,
         "lat": null
     },
-    "menuItems": [
+    "menu_items": [
         {
             "id": 27,
             "name_et": "Porgandipüreesupp",

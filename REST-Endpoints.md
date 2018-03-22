@@ -6,54 +6,67 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
 
 ## Endpoints
 
-### Cafe details
+### Food service details
 
-* Endpoint: `/cafes`
+* Endpoint: `/foodservices`
 * Method: GET
 * Returns:
 
 ```
 [
     {
-        "id": CAFE_ID_1,
-        "name": "cafeNameOne",
+        "id": 1,
+        "name": "TTÜ Peahoone Söökla",
+        "website": null,
+        "lon": null,
+        "lat": null,
+        "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf"
     },
     {
-        "id": CAFE_ID_2,
-        "name": "cafeNameTwo",
+        "id": 2,
+        "name": "TTÜ IT-maja Söökla",
+        "website": null,
+        "lon": null,
+        "lat": null,
+        "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_it_maja.pdf"
     }
 ]
 ```
 
 ### Menu details
 
-* Endpoint: `/menus/{cafe-id}/menu`
+* Endpoint: `/foodservices/{foodservice-id}/menus/today`
 * Method: GET
 * Returns: (returns only EUR currency at the moment)
 
-Example query: `/menus/1/menu`
-
-The topmost `id` is the identification number of the menu.
+Example query: `/foodservices/1/menus/today`
 
 ```
 {
-    "id": 56,
-    "name": "Ehitajate tee 5, Tallinn (TTÜ, peahoone)",
-    "date": "26.02.2018",
+    "id": 4,
+    "date": "2018-03-22",
+    "food_service": {
+        "id": 1,
+        "name": "TTÜ Peahoone Söökla",
+        "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf",
+        "website": null,
+        "lon": null,
+        "lat": null
+    },
     "menuItems": [
         {
-            "id": 496,
-            "name": "Seenepüreesupp",
-            "currency": "EUR",
-            "price_big_decimal": 1.2,
-            "price_string": "€1.20"
+            "id": 27,
+            "name_et": "Porgandipüreesupp",
+            "name_en": "Sweet potato puree soup with broccoli and curry",
+            "price": 1.2,
+            "currency": "EUR"
         },
         {
-            "id": 497,
-            "name": "Aedvilja -  kalasupp kinoaga",
-            "currency": "EUR",
-            "price_big_decimal": 2,
-            "price_string": "€2.00"
+            "id": 28,
+            "name_et": "Selge kalasupp",
+            "name_en": "Fish soup",
+            "price": 2,
+            "currency": "EUR"
         }
     ]
 }

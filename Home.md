@@ -7,7 +7,6 @@
 
 ## Design
 * [User Stories](https://github.com/karniol/lunchbot/wiki/User-Stories)
-* [User Interface](https://github.com/karniol/lunchbot/wiki/User-Interface)
 
 ## Documentation
 ### Setup

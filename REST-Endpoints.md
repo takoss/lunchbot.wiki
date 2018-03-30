@@ -6,11 +6,10 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
 
 ## Endpoints
 
-### Food service details
-
-* Endpoint: `/foodservices`
+### `/foodservices`
 * Method: GET
-* Returns:
+* Returns: A list of all food services along with their info, but without menus.
+* Structure:
 
 ```
 [
@@ -33,13 +32,11 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
 ]
 ```
 
-### Menu details
-
-* Endpoint: `/foodservices/{foodservice-id}/menus/today`
+### `/foodservices/{foodservice-id}/menus/today`
 * Method: GET
-* Returns: (returns only EUR currency at the moment)
-
-Example query: `/foodservices/1/menus/today`
+* Example query: `/foodservices/1/menus/today`
+* Returns: the menu of today for the given foodservice-id.
+* Structure:
 
 ```
 {
@@ -70,4 +67,47 @@ Example query: `/foodservices/1/menus/today`
         }
     ]
 }
+```
+
+### `/menus/filter/{max-price}`
+* Method: GET
+* Example queries `/menus/filter/2.3/`, `/menus/filter/2,3`
+* Returns: a list of all menus of today that have at least one menu item that costs less than or equal to the given max price. 
+* Menu items in the menus are displayed only if their price is less than or equal to the given max price.
+* The menu items are sorted according to price, ascending.
+* Decimals will not work without a slash at the end. For example /menus/filter/2.3 will be interpreted as max-price == "2", not "2.3". So, use "/menus/filter/2.3/" instead for decimal proofing.
+* All commas (",") are replaced with periods (".") in the input, so commas can be used as well.
+* Structure:
+
+```
+[
+    {
+        "id": 4,
+        "date": "2018-03-29",
+        "menu_items": [
+            {
+                "id": 25,
+                "name_et": "Hernepüreesupp",
+                "name_en": "Sweet pea creamy soup",
+                "price": 1.2,
+                "currency": "EUR"
+            },
+            {
+                "id": 26,
+                "name_et": "Aasiapärane kana-nuudlisupp",
+                "name_en": "Asian chicken-noodle soup",
+                "price": 2,
+                "currency": "EUR"
+            }
+        ],
+        "food_service": {
+            "id": 1,
+            "name": "TTÜ Peahoone",
+            "website": null,
+            "lon": null,
+            "lat": null,
+            "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf"
+        }
+    }
+]
 ```

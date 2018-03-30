@@ -15,18 +15,20 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
 [
     {
         "id": 1,
-        "name": "TTÜ Peahoone Söökla",
         "website": null,
         "lon": null,
         "lat": null,
+        "name_en": "TTÜ U01",
+        "name_et": "TTÜ Peahoone",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf"
     },
     {
         "id": 2,
-        "name": "TTÜ IT-maja Söökla",
         "website": null,
         "lon": null,
         "lat": null,
+        "name_en": "TTÜ IT-building",
+        "name_et": "TTÜ IT-maja",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_it_maja.pdf"
     }
 ]
@@ -44,7 +46,8 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
     "date": "2018-03-22",
     "food_service": {
         "id": 1,
-        "name": "TTÜ Peahoone Söökla",
+        "name_et": "TTÜ Peahoone",
+        "name_en": "TTÜ U01",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf",
         "website": null,
         "lon": null,
@@ -102,7 +105,8 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
         ],
         "food_service": {
             "id": 1,
-            "name": "TTÜ Peahoone",
+            "name_et": "TTÜ Peahoone",
+            "name_en": "TTÜ U01",
             "website": null,
             "lon": null,
             "lat": null,

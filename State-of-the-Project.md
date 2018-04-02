@@ -1,3 +1,10 @@
+# April 2, 2018
+
+## Burndown Graph
+
+![Burndown Graph](https://i.imgur.com/2l5XrQu.png)
+
+
 # March 13, 2018
 
 ## Retrospective

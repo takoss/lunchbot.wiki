@@ -8,7 +8,7 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
 
 ### `/foodservices`
 * Method: GET
-* Returns: A list of all food services along with their info, but without menus.
+* Returns: A list of all food services along with their full info, but without menus.
 * Structure:
 
 ```
@@ -18,6 +18,9 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
         "website": null,
         "lon": null,
         "lat": null,
+        "open_today": true,
+        "open_time": "09:15",
+        "close_time": "10:15",
         "name_en": "TTÜ U01",
         "name_et": "TTÜ Peahoone",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf"
@@ -27,6 +30,9 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
         "website": null,
         "lon": null,
         "lat": null,
+        "open_today": false,
+        "open_time": null,
+        "close_time": null,
         "name_en": "TTÜ IT-building",
         "name_et": "TTÜ IT-maja",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_it_maja.pdf"
@@ -48,6 +54,9 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
         "id": 1,
         "name_et": "TTÜ Peahoone",
         "name_en": "TTÜ U01",
+        "open_today": true,
+        "open_time": "09:15",
+        "close_time": "10:15",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf",
         "website": null,
         "lon": null,
@@ -107,6 +116,9 @@ Given an endpoint `/menus/` that returns all the saved menus and a Spring server
             "id": 1,
             "name_et": "TTÜ Peahoone",
             "name_en": "TTÜ U01",
+            "open_today": true,
+            "open_time": "09:15",
+            "close_time": "10:15",
             "website": null,
             "lon": null,
             "lat": null,

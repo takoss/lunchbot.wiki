@@ -1,3 +1,30 @@
+# April 10, 2018
+
+## Activity rundown
+#### Charlie: front-end ninja
+- Re-designed mobile app with Bootstrap
+- Created price filtering interface
+- Created FoodService details view within Menu view
+- Improved navigation and routing within the app
+- Wrote unit tests for menu parser strategies
+- Refactored code: back-end and front-end
+- Improved menu parsing strategies
+
+#### Tanel: back-end samurai
+- Improved and documented database design
+- Created price filtering server-side functionality
+- Added parser for Rahva Toit
+- Added and documented REST endpoints
+- Wrote unit tests for Spring and menu parser strategies
+- Refactored code: back-end
+
+## Third iteration plans
+- More FoodServices
+- Improve details view of FoodService in Menu view
+- Rating system and sorting by popularity
+- MenuItem tags, e.g. daily offer, vegetarian
+- Refactoring, optimizing code for scalability
+
 # April 2, 2018
 
 ## Burndown Graph

@@ -34,6 +34,8 @@
 
 ![Burndown Graph](https://i.imgur.com/joH3Xzi.png)
 
+_We planned to add the rating functionality during the second iteration. The feature is now planned for the third iteration._
+
 
 # March 13, 2018
 

@@ -26,6 +26,10 @@
 - Refactoring, optimizing code for scalability
 - Bathe in dollars
 
+## Problems
+- Both team members should have an overview and better understanding of both front-end and back-end
+- We should add more detailed comments within the code
+
 ## Burndown Graph
 
 ![Burndown Graph](https://i.imgur.com/joH3Xzi.png)

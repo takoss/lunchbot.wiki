@@ -24,6 +24,7 @@
 - Rating system and sorting by popularity
 - MenuItem tags, e.g. daily offer, vegetarian
 - Refactoring, optimizing code for scalability
+- Bathe in dollars
 
 # April 2, 2018
 

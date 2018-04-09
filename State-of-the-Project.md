@@ -26,11 +26,9 @@
 - Refactoring, optimizing code for scalability
 - Bathe in dollars
 
-# April 2, 2018
-
 ## Burndown Graph
 
-![Burndown Graph](https://i.imgur.com/2l5XrQu.png)
+![Burndown Graph](https://i.imgur.com/joH3Xzi.png)
 
 
 # March 13, 2018

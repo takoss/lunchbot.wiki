@@ -15,6 +15,7 @@
 - Created price filtering server-side functionality
 - Added parser for Rahva Toit
 - Added and documented REST endpoints
+- Created opening times back end functionality
 - Wrote unit tests for Spring and menu parser strategies
 - Refactored code: back-end
 

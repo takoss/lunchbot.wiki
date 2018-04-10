@@ -20,6 +20,7 @@
 
 ## Third iteration plans
 - More FoodServices
+- Option to display in English
 - Improve details view of FoodService in Menu view
 - Rating system and sorting by popularity
 - MenuItem tags, e.g. daily offer, vegetarian
@@ -27,8 +28,7 @@
 - Bathe in dollars
 
 ## Problems
-- Both team members should have an overview and better understanding of both front-end and back-end
-- We should add more detailed comments within the code
+- Document better
 
 ## Burndown Graph
 

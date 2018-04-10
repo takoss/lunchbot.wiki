@@ -25,6 +25,7 @@
 - Rating system and sorting by popularity
 - MenuItem tags, e.g. daily offer, vegetarian
 - Refactoring, optimizing code for scalability
+- Make it clear that the FoodService is closed for today if it is so
 - Bathe in dollars
 
 ## Problems

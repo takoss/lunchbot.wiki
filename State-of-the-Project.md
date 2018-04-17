@@ -1,3 +1,22 @@
+# April 17, 2018
+
+## Retrospective
+
+#### Stop
+- 
+
+#### Start
+- 
+
+#### More
+- 
+
+#### Less
+- 
+
+#### Keep
+- 
+
 # April 10, 2018
 
 ## Activity rundown

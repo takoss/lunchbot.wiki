@@ -4,6 +4,7 @@
 
 * [Initial Plan](https://github.com/karniol/lunchbot/wiki/Initial-Plan)
 * [**State of the Project**](https://github.com/karniol/lunchbot/wiki/State-of-the-Project)
+* [**Security Report**](https://github.com/karniol/lunchbot/wiki/Security-Report)
 
 ## Design
 

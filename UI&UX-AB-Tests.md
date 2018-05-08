@@ -15,5 +15,5 @@ Questions:
 | Appearance average | 8.67 | 8.92 |
 | Appearance std dev | 0.51 | 0.67 |
 
-
+Nothing concrete stood out from the proposals as especially popular, though there were some feature requests we are already working on.
 

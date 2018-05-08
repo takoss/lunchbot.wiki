@@ -9,6 +9,7 @@
 ## Design
 
 * [User Stories](https://github.com/karniol/lunchbot/wiki/User-Stories)
+* [UI&UX A/B Tests](https://github.com/karniol/lunchbot/wiki/UI&UX-A-B-Tests)
 
 ## Documentation
 ### Definitions

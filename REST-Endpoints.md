@@ -4,10 +4,17 @@ We use REST by navigating to a URL called an endpoint.
 
 Given an endpoint `/foodservices/` that returns all the saved menus and a Spring server located at `localhost:8080`, we can send a GET request to `localhost:8080/foodservices/`, which will yield a response in JSON. It is also possible to give parameters.
 
+**NB! Every endpoint requires a GET parameter "lang" with the value being a supported language identifier in order to display the names in the correct language!**
+
+Supported language identifiers are currently:
+* "en" - English
+* "et" - Estonian
+
 ## Endpoints
 
 ### `/foodservices`
 * Method: GET
+* Example query: `/foodservices?lang=en`
 * Returns: A list of all food services along with their full info, but without menus.
 * Structure:
 
@@ -21,8 +28,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
         "open_today": true,
         "open_time": "09:15",
         "close_time": "10:15",
-        "name_en": "TTÜ U01",
-        "name_et": "TTÜ Peahoone",
+        "name": "U01 cafeteria"
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf"
     },
     {
@@ -33,8 +39,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
         "open_today": false,
         "open_time": null,
         "close_time": null,
-        "name_en": "TTÜ IT-building",
-        "name_et": "TTÜ IT-maja",
+        "name": "IT-building cafeteria",
         "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_it_maja.pdf"
     }
 ]
@@ -42,7 +47,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
 
 ### `/foodservices/{foodservice-id}/menus/today`
 * Method: GET
-* Example query: `/foodservices/1/menus/today`
+* Example query: `/foodservices/1/menus/today?lang=et`
 * Returns: the menu of today for the given foodservice-id.
 * Structure:
 
@@ -52,8 +57,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
     "date": "2018-03-22",
     "food_service": {
         "id": 1,
-        "name_et": "TTÜ Peahoone",
-        "name_en": "TTÜ U01",
+        "name": "Peahoone söökla"
         "open_today": true,
         "open_time": "09:15",
         "close_time": "10:15",
@@ -65,16 +69,14 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
     "menu_items": [
         {
             "id": 27,
-            "name_et": "Porgandipüreesupp",
-            "name_en": "Sweet potato puree soup with broccoli and curry",
+            "name": "Porgandipüreesupp"
             "price": 1.2,
             "currency": "EUR",
             "vegetarian": true
         },
         {
             "id": 28,
-            "name_et": "Selge kalasupp",
-            "name_en": "Fish soup",
+            "name": "Selge kalasupp"
             "price": 2,
             "currency": "EUR",
             "vegetarian": false
@@ -85,7 +87,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
 
 ### `/menus/filter/{max-price}`
 * Method: GET
-* Example queries `/menus/filter/2.3/`, `/menus/filter/2,3`
+* Example queries `/menus/filter/2.3/?lang=en`, `/menus/filter/2,3?lang=en`
 * Returns: a list of all menus of today that have at least one menu item that costs less than or equal to the given max price. 
 * Menu items in the menus are displayed only if their price is less than or equal to the given max price.
 * The menu items are sorted according to price, ascending.
@@ -101,16 +103,14 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
         "menu_items": [
             {
                 "id": 25,
-                "name_et": "Hernepüreesupp",
-                "name_en": "Sweet pea creamy soup",
+                "name": "Sweet pea creamy soup",
                 "price": 1.2,
                 "currency": "EUR",
                 "vegetarian": true
             },
             {
                 "id": 26,
-                "name_et": "Aasiapärane kana-nuudlisupp",
-                "name_en": "Asian chicken-noodle soup",
+                "name": "Asian chicken-noodle soup",
                 "price": 2,
                 "currency": "EUR",
                 "vegetarian": false
@@ -118,8 +118,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
         ],
         "food_service": {
             "id": 1,
-            "name_et": "TTÜ Peahoone",
-            "name_en": "TTÜ U01",
+            "name": "U01 cafeteria",
             "open_today": true,
             "open_time": "09:15",
             "close_time": "10:15",
@@ -134,6 +133,7 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
 
 ### `/menus/vege`
 * Method: GET
+* Example query: `/menus/vege?lang=et`
 * Returns: a list of all menus of today that have at least one menu item that is vegetarian.
 * Menu items in the menus are displayed only if they are vegetarian.
 * The menu items are sorted according to price, ascending.
@@ -150,24 +150,21 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
                 "currency": "EUR",
                 "price": 1.2,
                 "vegetarian": true,
-                "name_en": "Gazpacho",
-                "name_et": "Gazpacho"
+                "name": "Gazpacho"
             },
             {
                 "id": 3043,
                 "currency": "EUR",
                 "price": 2.9,
                 "vegetarian": true,
-                "name_en": "Ratatouille",
-                "name_et": "Klassikaline ratatouille"
+                "name": "Klassikaline ratatouille"
             },
             {
                 "id": 3044,
                 "currency": "EUR",
                 "price": 2.9,
                 "vegetarian": true,
-                "name_en": "Cabbage schnitzel with cheese",
-                "name_et": "Kapsašnitsel juustuga"
+                "name": "Kapsašnitsel juustuga"
             }
         ],
         "food_service": {
@@ -178,15 +175,9 @@ Given an endpoint `/foodservices/` that returns all the saved menus and a Spring
             "open_today": true,
             "open_time": "08:30",
             "close_time": "16:30",
-            "name_en": "U01 cafeteria",
-            "name_et": "Peahoone söökla",
-            "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf",
-            "parser": {
-                "id": 1,
-                "name": "BALTIC"
-            }
-        },
-
+            "name": "Peahoone söökla",
+            "menu_url": "http://www.daily.lv/download/?f=dn_daily_nadalamenuu_ttu_peahoone.pdf"
+        }
     }
 ]
 ```

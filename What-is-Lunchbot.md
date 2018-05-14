@@ -10,7 +10,7 @@ If you'd like to browse the menus of cafeterias around the campus, Lunchbot is f
 
 ## What features does it have?
 
-Lunchbot can magically filter the menus by price, showing you everything that's cheap enough, or by preference, displaying vegetarian menus, for example.
+Lunchbot can magically filter the menus by price, showing you everything that's cheap enough, or by preference, displaying vegetarian menus, for example. All this with a slick user interface!
 
 ## Does this service cost anything?
 

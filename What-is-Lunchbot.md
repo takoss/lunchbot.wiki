@@ -4,9 +4,7 @@ Lunchbot is a web application for displaying menus of all the cafeterias, restra
 
 ## Who is it for?
 
-Lunchbot does not discriminate based on race, sexuality, or preferred pizza toppings.
-
-If you'd like to browse the menus of cafeterias around the campus, Lunchbot is for you!
+Lunchbot does not discriminate based on race, sexuality, or preferred pizza toppings. If you'd like to browse the menus of cafeterias around the campus, Lunchbot is for you!
 
 ## What features does it have?
 

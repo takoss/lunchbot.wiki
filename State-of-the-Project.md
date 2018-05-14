@@ -2,8 +2,8 @@
 ## Activity rundown
 #### Charlie
 - Created user interface for displaying vegetarian menu items 
-- Added internatiolization support for the user interface
-- Front-end bug fixes and other small improvments
+- Added internationalization support for the user interface
+- Front-end bug fixes and other small improvements
 - Refactored for scalability
 #### Tanel
 - Added parsing for vegetarian menu items

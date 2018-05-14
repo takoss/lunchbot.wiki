@@ -1,3 +1,20 @@
+# May 16, 2018
+## Activity rundown
+#### Charlie
+- Created user interface for displaying vegetarian menu items 
+- Added internatiolization support for the user interface
+- Front-end bug fixes and other small improvments
+- Refactored for scalability
+#### Tanel
+- Added parsing for vegetarian menu items
+- REST endpoints for different locales
+- Parser bug fixes
+- Refactored for scalability
+- Unit testing
+
+## Burndown Graph
+![Burndown Graph](https://i.imgur.com/re1kvqi.png)
+
 # April 10, 2018
 
 ## Activity rundown

@@ -10,7 +10,7 @@
 ## Design
 
 * [User Stories](https://github.com/karniol/lunchbot/wiki/User-Stories)
-* [**Overview of Application Architecture**](https://github.com/karniol/lunchbot/wiki/Overview-of-Application-Architecture)
+* [**Overview of Architecture**](https://github.com/karniol/lunchbot/wiki/Overview-of-Architecture)
 * [**UI&UX AB Tests**](https://github.com/karniol/lunchbot/wiki/UI&UX-AB-Tests)
 
 ## Documentation
